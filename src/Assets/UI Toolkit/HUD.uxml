@@ -1,0 +1,19 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/HUD.uss"/>
+    <ui:VisualElement name="root">
+        <ui:VisualElement name="left-pane">
+            <ui:VisualElement name="pee-bar-bg" class="pee-bar"/>
+            <ui:VisualElement name="pee-fill"/>
+            <ui:VisualElement name="pee-bar-meter" class="pee-bar"/>
+            <ui:VisualElement name="pee-boy" class="pee-bar"/>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="dialog-box">
+            <ui:Label name="dialog-box-label" />
+        </ui:VisualElement>
+        
+        <ui:VisualElement name="portrait-torso" class="portrait"/>
+        <ui:VisualElement name="portrait-chin" class="portrait"/>
+        <ui:VisualElement name="portrait-head" class="portrait"/>
+    </ui:VisualElement>
+</ui:UXML>

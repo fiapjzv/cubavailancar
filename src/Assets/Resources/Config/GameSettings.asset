@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e665b25dc7c6534b194fca3b82ecd2bd, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: Assembly-CSharp::GameSettings
+  mainCameraPrefab: {fileID: 8003949693362565879, guid: 0d778afef1626d89a9ce4d8619aeef31, type: 3}
+  loadingScreenPrefab: {fileID: 4757274733974304719, guid: 7021e88307e6071fd8de350996e36b73, type: 3}
+  paperExplosionEmitterPrefab: {fileID: 8573652768549793625, guid: ec4ebab94386a906cba15917383a627d, type: 3}

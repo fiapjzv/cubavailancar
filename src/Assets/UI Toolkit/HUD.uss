@@ -1,0 +1,147 @@
+:root {
+    --color-cardboard-brown: rgb(193, 149, 93);
+    --color-cardboard-red: rgb(211, 86, 86);
+    --color-pee: #F1E011;
+    --color-text-dark: #1a1918;
+
+    --spacing-1: 5px;
+    --spacing-8: 25px;
+    --spacing-12: 40px;
+
+    --border-thickness: 2px;
+    --font-dialog: 50px;
+
+    /* fidel portrait is 853 x 1536 => aspect ratio 0.555339*/
+    --portrait-talking-height: 648px;
+    --portrait-talking-width: 360px;
+}
+
+#root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+#left-pane {
+    position: absolute;
+    left: var(--spacing-12);
+    top: 0;
+    bottom: 0;
+    width: 10%;
+}
+
+#pee-boy {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/pee_bar_boy.png');
+}
+
+#pee-bar-bg {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/pee_bar_bg.png');
+}
+
+#pee-bar-meter {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/pee_bar_meter.png');
+}
+
+.pee-bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+
+    -unity-background-scale-mode: scale-to-fit;
+
+    background-position-x: center;
+    background-position-y: top 50px;
+}
+
+#pee-fill {
+    position: absolute;
+    left: 65px;
+    bottom: 350px;
+
+    width: 70px;
+    height: 1px;
+
+    background-color: var(--color-pee);
+    opacity: 0.4;
+
+    transition-property: height;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-out-bounce;
+}
+
+#dialog-box {
+    position: absolute;
+    bottom: var(--spacing-8);
+    right: var(--portrait-talking-width);
+    max-width: 60%;
+
+    padding: var(--spacing-12);
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/dialog_box_bg_3.png');
+
+    -unity-slice-left: 20;
+    -unity-slice-top: 20;
+    -unity-slice-right: 20;
+    -unity-slice-bottom: 20;
+}
+
+#dialog-box-label {
+    font-size: var(--font-dialog);
+    color: var(--color-text-dark);
+
+    -unity-font-definition: url('project://database/Assets/Fonts/TFRevolucion_V3%20SDF.asset');
+    -unity-font-style: normal;
+
+    -unity-text-align: middle-center;
+    white-space: normal;
+
+    /*border-width: 5px;*/
+    /*border-color: red;*/
+}
+
+.portrait {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+
+    height: var(--portrait-talking-height);
+    width: var(--portrait-talking-width);
+
+    transition-property: scale;
+    transition-duration: 50ms;
+    transition-timing-function: linear;
+
+    background-position-x: right 0;
+    background-position-y: bottom 0;
+    background-repeat: no-repeat;
+
+    scale: 0.58 0.58;
+    transform-origin: bottom right;
+}
+
+.portrait.talking {
+    scale: 1 1;
+    background-position-y: bottom -50px;
+}
+
+#portrait-torso {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/fidel_torso.png');
+}
+
+#portrait-chin {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/fidel_chin.png');
+}
+
+#portrait-head {
+    background-image: url('project://database/Assets/UI%20Toolkit/Images/fidel_head.png');
+    background-position-y: bottom -25px;
+}
+
